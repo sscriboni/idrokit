@@ -1,0 +1,68 @@
+/* Design tokens ad alto contrasto per uso da cantiere (esterni soleggiati e locali tecnici bui) */
+:root {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --touch-min: 48px;
+
+  /* Tema Chiaro (High-Contrast Daylight) */
+  --bg: #F3F6FA;
+  --surface: #FFFFFF;
+  --surface-alt: #E9EFF7;
+  --border: #C5D2E3;
+  --border-strong: #8FA6C4;
+
+  --text: #0F172A;
+  --text-muted: #475569;
+
+  --primary: #0B5ED7;
+  --primary-hover: #094DB1;
+  --primary-soft: #E1EEFF;
+  --primary-text: #FFFFFF;
+
+  --accent: #D97706;
+  --accent-soft: #FEF3C7;
+
+  --ok: #15803D;
+  --ok-soft: #DCFCE7;
+  --warn: #B45309;
+  --warn-soft: #FEF3C7;
+  --danger: #B91C1C;
+  --danger-soft: #FEE2E2;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.10);
+}
+
+[data-theme="dark"] {
+  /* Tema Scuro (Cantine / Locali tecnici) */
+  --bg: #0B1220;
+  --surface: #131D31;
+  --surface-alt: #1C2942;
+  --border: #2D3F61;
+  --border-strong: #4A6491;
+
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+
+  --primary: #3B82F6;
+  --primary-hover: #60A5FA;
+  --primary-soft: #172B4D;
+  --primary-text: #FFFFFF;
+
+  --accent: #F59E0B;
+  --accent-soft: #3B2808;
+
+  --ok: #22C55E;
+  --ok-soft: #0F2E1D;
+  --warn: #FBBF24;
+  --warn-soft: #3B2808;
+  --danger: #F87171;
+  --danger-soft: #3B1418;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+}

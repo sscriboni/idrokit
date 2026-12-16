@@ -1,0 +1,16 @@
+# Segreti e configurazioni locali
+config/config.php
+.env
+ftp_config.json
+
+# OS e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Log e temporanei
+*.log
+tmp/

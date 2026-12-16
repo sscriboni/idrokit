@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B5ED7"/>
+      <stop offset="100%" stop-color="#084298"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEBFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Goccia termoidraulica -->
+  <path d="M256 84 C256 84 134 222 134 304 C134 371 189 426 256 426 C323 426 378 371 378 304 C378 222 256 84 256 84 Z" fill="url(#drop)"/>
+  <!-- Accento termico / caldaia ambra interno -->
+  <path d="M256 206 C256 206 196 274 196 314 C196 347 223 374 256 374 C289 374 316 347 316 314 C316 274 256 206 256 206 Z" fill="#F59E0B"/>
+  <!-- Riflesso tecnico -->
+  <circle cx="232" cy="306" r="14" fill="#FFFFFF" opacity="0.85"/>
+</svg>

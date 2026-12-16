@@ -1,0 +1,9 @@
+{
+  "host": "ftp.tuodominio.it",
+  "port": 21,
+  "user": "utente_ftp",
+  "password": "password_ftp",
+  "ftps": true,
+  "remote_public_dir": "/public_html/idrokit",
+  "remote_private_dir": "/idrokit_private"
+}
